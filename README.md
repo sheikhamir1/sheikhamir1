@@ -21,7 +21,7 @@ Building on this full-stack background, I have transitioned deeply into **Genera
 
 ### 🌟 Open Source Contributions
 
-* **GPT Researcher (30k+ Stars):** Patched a critical type-casting bug in the core LLM compilation engine to support Google Gemini's multimodal response architecture. [(View PR #2282)](https://github.com/assafelovic/gpt-researcher/pull/2282)
+* **GPT Researcher (30k+ Stars):** Patched a critical type-casting bug in the core LLM compilation engine to support Google Gemini's multimodal response architecture. [(View PR #2282)](https://github.com/assafelovic/gpt-researcher/pull/2282), [(View Commit #ce81223)](https://github.com/assafelovic/gpt-researcher/commit/ce81223518589533b290a03485ad0ade59f64a71)
 
 ### 💼 Experience & Projects
 
