@@ -10,8 +10,6 @@
 
 I build on the web and in AI: front-end and back-end with the **MERN stack** (MongoDB, Express.js, React.js, Node.js), plus web penetration testing and End-to-End QA testing. I have transitioned deeply into **Generative AI and Agentic Engineering**, and now I ship complete production-ready AI products solo — local-first RAG systems and LangGraph agents, from architecture to deployment. Currently pursuing my Master's in Computer Application (MCA), I pick real problems and solve them end to end.
 
-
-
 ### 🛠️ Technical Arsenal
 
 * **AI & Data:** Generative AI, Agentic Frameworks, MCP, RAG Architectures, Python
