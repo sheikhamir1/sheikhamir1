@@ -1,6 +1,6 @@
-# Hi there, I'm Amir Sohail Sheikh 👋
+# Hi there, I'm Amir Sohail Shiek 👋
 
-### 🚀 Full Stack Web Developer & Generative AI Engineer | Cybersecurity Enthusiast & QA Tester
+### 🚀 Generative AI Engineer — production-ready AI products (RAG + AI agents) end to end · MERN full-stack · Cyber security & QA
 
 📧 [Amirsohail898198@gmail.com](https://www.google.com/search?q=mailto%3AAmirsohail898198%40gmail.com) | 📞 (+91) 8017028827
 
