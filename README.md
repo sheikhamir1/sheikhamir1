@@ -16,9 +16,15 @@
 ### 🚀 Flagship Products
 
 * 🚀 **[Deep Research Agent](https://github.com/sheikhamir1/deep-research-agent)** — a local-first LangGraph agent that turns one topic into a fully sourced 50–80 page book: 18-node graph, pause/resume across crashes, deterministic citation verification, claim ledger, per-request token accounting, 87 tests + green CI — no major open-source deep-research agent surveyed documents this combination. [Live demo](https://sheikhamir77-deep-research-agent.hf.space) *(Python · LangGraph · NVIDIA NIM)*
+  
 * 🚀 **[Browser Intelligence](https://github.com/sheikhamir1/browser-intelligent)** — a local-first second brain for the web: a Chrome extension captures pages into FastAPI + PostgreSQL/pgvector; answers carry clickable citations with grounding enforced in code, hybrid search (HNSW + keyword, RRF), and per-job vector provenance that detects stale embeddings — ~44k source lines, 670 tests, 7-job CI, runs fully offline with no API keys. No surveyed local-first AI tool documents this combination. *(Python · FastAPI · pgvector · React · MIT)*
+
 * 🚀 **[AI Codebase Investigator](https://app.amirsohailshiek.in/)** — an AI-powered codebase intelligence platform spanning 30,000+ source lines: preview any GitHub repo before downloading, an AI engine Download Advisor classifies every file before indexing, then grounded chat with file:line citations. Built-in assistants: contribution assistant, debug assistant, repo understanding assistant, and question-answer assistant over a full architecture tree. Full auth — JWT, refresh-token rotation, email verification, rate limiting, account lockout — with 446 tests and 18 browser-verified journeys. Live product at [app.amirsohailshiek.in](https://app.amirsohailshiek.in); source private.
 *Python · FastAPI · React · PostgreSQL/pgvector · embedding model · AI engine · tree-sitter*
+
+* 🚀 **[VidSEO Studio](https://github.com/sheikhamir1/VidSEO-Studio)** — an AI-powered YouTube SEO studio: upload a finished video once, AI extracts audio locally via FFmpeg and generates ranking-ready title, description, tags, topic discussed in the video, and SEO score — then publish metadata directly to YouTube in one click, private by default, your video never leaves your computer. Runs fully local-first via Docker with no cloud database, no accounts, and no tracking.🔧 Built for long-form creators — resumable 32 MiB-part uploads handle 10+ hour videos, lossless FLAC extraction, 1-hour audio chunks with map-reduce analysis, repair loops on validation failure, and live SSE progress through every pipeline stage.
+🤖 Multiple AI providers — Gemini (default), NVIDIA NIM, any OpenAI-compatible endpoint, or offline mock; editable Jinja2 prompt templates per use-case; versioned SEO history with edit/restore/regenerate; one-click YouTube OAuth publishing. MIT licensed.
+*Python · FastAPI · React · PostgreSQL · FFmpeg · Docker · Gemini / OpenAI-compatible AI And More.
 
 ### 🛠️ Technical Arsenal
 
